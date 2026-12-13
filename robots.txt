@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thanks
+Disallow: /api
+Disallow: /admin
+Sitemap: https://tandi345645321.github.io/QuetraGramTG/sitemap.xml
