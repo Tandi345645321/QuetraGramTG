@@ -13,4 +13,37 @@
 <header class="site-header"><div class="header-inner"><a class="brand" href="./"><img src="assets/quetra-icon.svg" alt="" width="38" height="38"><span>Quetra<span class="brand-light">Gram</span></span></a><div class="header-tools"><button class="language-switch" id="errorLanguageToggle" type="button" aria-label="Switch language">EN</button><button class="theme-switch" id="themeToggle" type="button" aria-label="Переключить тему"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.4 8.4 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg></button><a class="language-switch" href="./">Главная</a></div></div></header>
 <main class="section-wrap error-wrap"><div><div class="error-code">404</div><h1 id="errorTitle">Кажется, эта страница потерялась.</h1><p id="errorText">Такой страницы здесь нет. Вернись на главную или перейди к скачиванию QuetraGram.</p><div class="error-actions"><a class="button button-primary" href="./" id="errorHome">На главную</a><a class="button button-glass" href="./#download" id="errorDownload">Скачать QuetraGram</a></div><div class="error-links"><a href="./#features">Возможности</a><a href="./#roadmap">Планы</a><a href="./#faq">FAQ</a><a href="https://t.me/quetragram" target="_blank" rel="noopener noreferrer">Telegram</a></div></div></main>
 <footer class="site-footer"><div class="footer-inner section-wrap"><div class="footer-bottom"><span>© 2026 QuetraGram</span><span>Независимый проект, не связанный с Telegram.</span></div></div></footer>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const lang = document.getElementById("errorLanguageToggle");
+  const theme = document.getElementById("themeToggle");
+  const copy = {
+    ru: ["Страница не найдена — QuetraGram","Кажется, эта страница потерялась.","Такой страницы здесь нет. Вернись на главную или перейди к скачиванию QuetraGram.","На главную","Скачать QuetraGram","Возможности","Планы","FAQ","Telegram"],
+    en: ["Page not found — QuetraGram","Looks like this page got lost.","There is no page here. Go back home or continue to the QuetraGram download.","Home","Download QuetraGram","Features","Roadmap","FAQ","Telegram"]
+  };
+  function setLang(v) {
+    const l = v === "en" ? "en" : "ru";
+    root.lang = l;
+    document.title = copy[l][0];
+    document.getElementById("errorTitle").textContent = copy[l][1];
+    document.getElementById("errorText").textContent = copy[l][2];
+    document.getElementById("errorHome").textContent = copy[l][3];
+    document.getElementById("errorDownload").textContent = copy[l][4];
+    document.querySelectorAll(".error-links a").forEach((a,i) => a.textContent = copy[l][5+i]);
+    lang.textContent = l === "ru" ? "EN" : "RU";
+    try { localStorage.setItem("quetra-language", l); } catch (_) {}
+  }
+  let l = "ru", t = "dark";
+  try { l = localStorage.getItem("quetra-language") || "ru"; t = localStorage.getItem("quetra-theme") || "dark"; } catch (_) {}
+  root.dataset.theme = t;
+  setLang(l);
+  lang.addEventListener("click", () => setLang(root.lang === "ru" ? "en" : "ru"));
+  theme.addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("quetra-theme", root.dataset.theme); } catch (_) {}
+  });
+})();
+</script>
 </body></html>
