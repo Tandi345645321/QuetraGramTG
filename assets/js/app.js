@@ -9,10 +9,9 @@
   const translations = {
     en: {
       "skip":"Skip to content",
-      "nav.features":"Features","nav.roadmap":"Roadmap","nav.faq":"FAQ","nav.download":"Download",
-      "hero.eyebrow":"INDEPENDENT TELEGRAM CLIENT",
+      "nav.features":"Features","nav.bot":"Bot Account","nav.roadmap":"Roadmap","nav.faq":"FAQ","nav.download":"Download",
       "hero.title":"Your Telegram.<br><span>Your rules.</span>",
-      "hero.lead":"QuetraGram is an alternative client for people who want more flexibility, control and a personal style of communication.",
+      "hero.lead":"QuetraGram is a Telegram-based client for Android. The project is focused on flexible interface customisation, additional privacy tools and new ways to manage conversations. Windows is the next major platform planned.",
       "hero.download":"Download for Android","hero.explore":"Explore features","hero.android":"Android — available","hero.windows":"Windows — coming soon",
       "hero.artCaption":"More possibilities. Your style.","hero.coming":"soon","hero.noteTop":"Choose your own look","hero.noteBottom":"A project in progress",
       "strip.one":"Android is the first platform","strip.two":"Windows is planned","strip.three":"Open-source project",
@@ -21,6 +20,22 @@
       "features.customTitle":"Themes and personalisation","features.customText":"Different themes and appearance options let you make the client feel like your own.","features.customFoot":"CHOOSE YOUR STYLE",
       "features.focusTitle":"Message history","features.focusText":"Preserving deleted messages and edit history are among the ideas being explored for the client. A calmer interface without ad noise is another project goal.","features.focusFoot":"IN DEVELOPMENT",
       "features.disclaimer":"Some of these capabilities are part of the development roadmap and may not be available in the current build. Check the notes for a specific version before installing it.",
+      "bot.eyebrow":"A SEPARATE MODE / BOT ACCOUNT",
+      "bot.title":"More than a chat client.<br><span>A dedicated mode for bots.</span>",
+      "bot.lead":"QuetraGram plans a dedicated Telegram bot management mode, separate from signing in to a personal account.",
+      "bot.status":"In development",
+      "bot.cardTitle":"Bot Account",
+      "bot.cardText":"Connect a bot with a Telegram Bot API token and work with its available chats and profile in a dedicated interface. This is a planned capability, not a promise that it is already available in the current build.",
+      "bot.link":"Follow development",
+      "bot.point1Title":"Chats and messages",
+      "bot.point1Text":"Work with available conversations and send text or media within the capabilities of the Telegram Bot API.",
+      "bot.point2Title":"Bot profile",
+      "bot.point2Text":"Manage the display name, description, short description and profile photo.",
+      "bot.point3Title":"Commands and settings",
+      "bot.point3Text":"Commands, menu button, inline mode, groups, privacy mode and topic settings where Telegram supports them.",
+      "bot.note":"This direction is part of the development roadmap. Available actions will depend on the limits and capabilities of the official Telegram Bot API.",
+      "faq.q6":"Which capabilities are planned next?",
+      "faq.a6":"Development areas include additional privacy tools, message history and a dedicated Bot Account mode. Availability will depend on the client version and Telegram capabilities.",
       "roadmap.eyebrow":"WHAT'S NEXT","roadmap.title":"Android today.<br><span>Windows next.</span>","roadmap.text":"QuetraGram starts with Android. A Windows version is the next planned step. Follow the news to hear when it launches.","roadmap.link":"Follow project updates","roadmap.available":"Available","roadmap.soon":"Coming soon",
       "download.eyebrow":"START WITH QUETRAGRAM","download.title":"Try a different<br><span>Telegram experience.</span>","download.text":"Get the Android client, explore the source code or join the project's community.","download.android":"Download for Android","download.source":"View source code","download.windows":"Windows version is in development","download.channel":"Project channel",
       "community.eyebrow":"STAY CONNECTED","community.title":"QuetraGram<br><span>on Telegram.</span>","community.text":"Project news, important changes and new version announcements are shared in the channel.","community.channel":"Telegram channel","community.bot":"Project bot","community.github":"GitHub repository",
@@ -45,7 +60,7 @@
     });
     languageToggle.textContent = lang === "ru" ? "EN" : "RU";
     languageToggle.setAttribute("aria-label", lang === "ru" ? "Switch language to English" : "Переключить язык на русский");
-    document.title = lang === "ru" ? "Скачать QuetraGram для Android — официальный сайт" : "Download QuetraGram for Android — Official website";
+    document.title = lang === "ru" ? "Скачать QuetraGram — альтернативный Telegram-клиент для Android" : "Download QuetraGram — alternative Telegram client for Android";
     try { localStorage.setItem("quetra-language", lang); } catch (_) {}
   }
 
