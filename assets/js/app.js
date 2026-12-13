@@ -6,6 +6,22 @@
   const primaryNav = document.getElementById("primaryNav");
   const currentYear = document.getElementById("currentYear");
 
+  // Every QuetraGram wordmark is a direct, predictable return-to-top control.
+  document.querySelectorAll(".brand").forEach(brand => {
+    brand.addEventListener("click", event => {
+      const href = brand.getAttribute("href");
+      if (href === "#top" || href === "./" || href === "/") {
+        event.preventDefault();
+        primaryNav?.classList.remove("open");
+        menuToggle?.setAttribute("aria-expanded", "false");
+        window.scrollTo({
+          top: 0,
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+        });
+      }
+    });
+  });
+
   const translations = {
     en: {
       "skip":"Skip to content",
