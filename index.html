@@ -9,9 +9,9 @@
   <title>Скачать QuetraGram для Android — официальный сайт</title>
   <link rel="canonical" href="https://tandi345645321.github.io/QuetraGramTG/">
   <link rel="icon" href="assets/quetra-icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/quetra-icon.svg">
+  <link rel="apple-touch-icon" href="assets/quetra-icon.svg">\n  <link rel="mask-icon" href="assets/quetra-icon.svg" color="#050505">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" href="assets/quetra-icon.webp" as="image" type="image/webp">
+  <link rel="preload" href="assets/quetra-icon.svg" as="image" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
@@ -26,14 +26,41 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "QuetraGram",
-    "applicationCategory": "CommunicationApplication",
-    "operatingSystem": "Android",
-    "description": "Независимый альтернативный клиент Telegram для Android.",
-    "downloadUrl": "https://github.com/Tandi345645321/QuetraGram",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "author": { "@type": "Organization", "name": "QuetraGram" }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "QuetraGram",
+        "url": "https://tandi345645321.github.io/QuetraGramTG/",
+        "sameAs": [
+          "https://github.com/Tandi345645321/QuetraGram",
+          "https://t.me/quetragram"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "QuetraGram",
+        "url": "https://tandi345645321.github.io/QuetraGramTG/",
+        "inLanguage": ["ru", "en"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "QuetraGram",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Android",
+        "description": "Независимый альтернативный клиент Telegram для Android.",
+        "downloadUrl": "https://github.com/Tandi345645321/QuetraGram"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type":"Question","name":"QuetraGram — это официальный Telegram?","acceptedAnswer":{"@type":"Answer","text":"Нет. QuetraGram — независимый сторонний клиент. Проект не связан с Telegram Messenger Inc."}},
+          {"@type":"Question","name":"На каких устройствах работает QuetraGram?","acceptedAnswer":{"@type":"Answer","text":"Сейчас основной платформой является Android. Версия для Windows запланирована."}},
+          {"@type":"Question","name":"Где скачать Android-клиент?","acceptedAnswer":{"@type":"Answer","text":"Перейдите в репозиторий QuetraGram на GitHub, где размещается информация о проекте и доступные материалы для загрузки."}},
+          {"@type":"Question","name":"Где посмотреть исходный код?","acceptedAnswer":{"@type":"Answer","text":"Исходный код проекта находится в репозитории GitHub."}},
+          {"@type":"Question","name":"Где следить за новостями?","acceptedAnswer":{"@type":"Answer","text":"Новости, изменения и анонсы публикуются в Telegram-канале @quetragram."}}
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -44,7 +71,7 @@
   <header class="site-header" id="top">
     <div class="header-inner">
       <a class="brand" href="#top" aria-label="QuetraGram — на главную">
-        <img src="assets/quetra-icon.webp" alt="" width="38" height="38">
+        <img src="assets/quetra-icon.svg" alt="" width="38" height="38">
         <span>Quetra<span class="brand-light">Gram</span></span>
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="primaryNav">
@@ -89,7 +116,7 @@
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
         <div class="hero-glass">
-          <div class="hero-icon-wrap"><img src="assets/quetra-icon.webp" alt="Эмблема QuetraGram — белая четырёхлучевая звезда на чёрном фоне" width="172" height="172"></div>
+          <div class="hero-icon-wrap"><img src="assets/quetra-icon.svg" alt="Эмблема QuetraGram — белая четырёхлучевая звезда на чёрном фоне" width="172" height="172"></div>
           <div class="hero-name">QuetraGram</div>
           <div class="hero-tagline" data-i18n="hero.artCaption">Больше возможностей. Твой стиль.</div>
           <div class="platform-pills">
@@ -105,7 +132,7 @@
     <section class="trust-strip section-wrap reveal" aria-label="Основная информация">
       <div><span class="strip-value">01</span><span data-i18n="strip.one">Android — первая платформа</span></div>
       <div><span class="strip-value">02</span><span data-i18n="strip.two">Windows — в планах</span></div>
-      <div><span class="strip-value">03</span><span data-i18n="strip.three">Открытый исходный код</span></div>
+      <div><span class="strip-value">03</span><span data-i18n="strip.three">Исходный код на GitHub</span></div>
     </section>
 
     <section class="section section-wrap" id="features">
@@ -157,7 +184,7 @@
         <div class="roadmap-visual reveal">
           <div class="device-card android-card">
             <div class="device-top"><span>QUETRAGRAM</span><span class="device-light"></span></div>
-            <div class="device-mark"><img src="assets/quetra-icon.webp" alt="" width="72" height="72"></div>
+            <div class="device-mark"><img src="assets/quetra-icon.svg" alt="" width="72" height="72"></div>
             <div class="device-label">ANDROID</div>
             <div class="device-status ready" data-i18n="roadmap.available">Доступно</div>
           </div>
@@ -189,7 +216,7 @@
           </div>
           <div class="download-meta"><span data-i18n="download.windows">Версия для Windows — в разработке</span><span class="meta-separator"></span><a href="https://t.me/quetragram" target="_blank" rel="noopener noreferrer" data-i18n="download.channel">Канал проекта</a></div>
         </div>
-        <div class="download-mark"><img src="assets/quetra-icon.webp" alt="" width="168" height="168"></div>
+        <div class="download-mark"><img src="assets/quetra-icon.svg" alt="" width="168" height="168"></div>
       </div>
     </section>
 
@@ -241,7 +268,7 @@
   <footer class="site-footer">
     <div class="footer-inner section-wrap">
       <div class="footer-top">
-        <a class="brand footer-brand" href="#top"><img src="assets/quetra-icon.webp" alt="" width="34" height="34"><span>Quetra<span class="brand-light">Gram</span></span></a>
+        <a class="brand footer-brand" href="#top"><img src="assets/quetra-icon.svg" alt="" width="34" height="34"><span>Quetra<span class="brand-light">Gram</span></span></a>
         <p data-i18n="footer.tagline">Твой Telegram. Твои правила.</p>
         <a class="back-top" href="#top" aria-label="Наверх"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a>
       </div>
