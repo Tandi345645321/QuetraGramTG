@@ -573,6 +573,3 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
   .bot-note { margin-inline: 8px; }
   .primary-nav { background: rgba(255,255,255,.045); backdrop-filter: blur(5px) saturate(1.9); -webkit-backdrop-filter: blur(5px) saturate(1.9); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .hero-glass, .bot-main-card, .feature-card, .device-card { backdrop-filter: none; -webkit-backdrop-filter: none; }
-}
